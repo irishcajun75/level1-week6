@@ -1,0 +1,20 @@
+/* Day 26: Community Learning Hub */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.page-header {
+  margin-bottom: 1rem;
+}
+
+.eyebrow {
+  color: #555;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+}
