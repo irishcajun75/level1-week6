@@ -10,7 +10,7 @@ console.log(activityTitles[0]);
 // Add a fourth title once
 activityTitles.push("Community Garden Walk");
 console.log(activityTitles.length);
-// Select the list and status elements
+// Select the list and
 const activityList = document.querySelector("#activity-list");
 const activityStatus = document.querySelector("#activity-status");
 // Render the titles as a list
@@ -23,5 +23,4 @@ function renderTitles(titles) {
   }
   activityStatus.textContent = "Showing " + titles.length + " activities.";
 }
-renderTitles(activityTitles);
 renderTitles(activityTitles);
