@@ -1,0 +1,36 @@
+<!-- this is an HTML page-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Make the page fit on a phone, not just a computer -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workshop Finder</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Body: what you see on the page -->
+    <h1>Workshop Finder</h1>
+    <p>Search a collection of workshops by title.</p>
+
+    <!-- Search form: submit runs the search, Clear starts over -->
+    <form id="search-form">
+      <label for="search-input">Title contains</label>
+      <input
+        id="search-input"
+        type="search"
+        autocomplete="off"
+        aria-describedby="search-help"
+      />
+      <button type="submit">Search</button>
+      <button type="button" id="clear-button">Clear</button>
+    </form>
+
+    <p id="search-help">Leave the search empty to show every workshop.</p>
+    <p id="result-status" aria-live="polite">Workshops found: 3</p>
+
+    <!-- Empty list: JavaScript fills it, one item per workshop -->
+    <ul id="workshop-list"></ul>
+  </body>
+</html>
