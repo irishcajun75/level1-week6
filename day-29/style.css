@@ -1,0 +1,38 @@
+/* Day 29 — simple look, so the search is easy to read */
+
+/* Page: calm background, readable text, room around the edges */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f3ea;
+  color: #222222;
+  padding: 1.5rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Heading: big, but not shouting */
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+/* Search box: wide enough to type "studio" in */
+input {
+  padding: 0.5rem;
+  font-size: 1rem;
+  width: 100%;
+  max-width: 300px;
+}
+
+/* Search button: plain, clear, easy to tap */
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  cursor: pointer;
+}
+
+/* The list: a little space between each activity */
+li {
+  margin-bottom: 0.5rem;
+}

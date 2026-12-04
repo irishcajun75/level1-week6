@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- This head part is setup only, nothing shows on the page -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Find an Activity</title>
+    <!-- style.css is the look, script.js is the doing, defer means load it last -->
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- The heading people see first -->
+    <h1>Find an Activity</h1>
+
+    <!-- Search form: typing here does nothing until you submit it -->
+    <form id="search-form">
+      <label for="search-input">Search activities</label>
+      <input
+        type="search"
+        id="search-input"
+        placeholder="Try studio, ing, or r"
+      />
+      <p id="search-help">
+        Type part of a name or topic. Leave it blank to show all 3.
+      </p>
+      <!-- type="submit" means Enter or this button both run the search -->
+      <button type="submit">Search</button>
+    </form>
+
+    <!-- This line tells you what happened: how many found, or none found -->
+    <p id="result-status">Showing all 3 activities.</p>
+
+    <!-- JavaScript will put the matching activities in this list -->
+    <ul id="activity-list"></ul>
+  </body>
+</html>
